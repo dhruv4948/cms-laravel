@@ -1,0 +1,48 @@
+php artisan dhruv:api Page --fields-file=resources/json/page.json --prefix=Backend/Cms/Page
+
+php artisan dhruv:api PageCategory --fields-file=resources/json/page_category.json --prefix=Backend/Cms/Page
+
+php artisan dhruv:api Product --fields-file=resources/json/product.json --prefix=Backend/Cms/Product
+
+php artisan dhruv:api ProductCategory --fields-file=resources/json/product_category.json --prefix=Backend/Cms/Product
+
+
+
+
+page 
+
+page - category  
+
+product - category  
+
+product
+
+menu
+
+widget
+
+widget_block
+
+dynamic list
+
+media
+
+fields
+
+gallery
+
+forms
+
+formfields
+
+formnotification
+
+blog
+
+blog - category
+
+news 
+
+news - category 
+
+site config
